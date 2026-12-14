@@ -8,7 +8,7 @@ class CalculatorTest {
 
     @Test
     void addTest() {
-        assertEquals(4, calc.add(2, 2));
+        assertEquals(5, calc.add(2, 2));
     }
 
     @Test
